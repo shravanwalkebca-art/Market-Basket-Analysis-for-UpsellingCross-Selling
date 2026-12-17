@@ -1,0 +1,52 @@
+transaction_id,split,known_items,hidden_item,hidden_name,rule_recs,pop_recs,rule_hit,pop_hit,num_rule_candidates
+T097,validation,P05|P06,P07,Rice,P03|P02,P16|P02|P12,False,False,2
+T098,validation,P06,P07,Rice,P05,P16|P02|P12,False,False,1
+T099,validation,P11,P13,Basic editor,P13,P06|P16|P02,True,False,1
+T100,validation,P03|P10,P11,Desk lamp,P09|P04|P01,P06|P16|P02,False,False,4
+T101,validation,P09|P10|P13|P15,P16,Keyboard,P04|P16|P06,P06|P16|P02,True,True,3
+T102,validation,P09,P10,Pen,P10,P06|P16|P02,True,False,1
+T103,validation,P06|P10|P12,P14,Pro editor,P09|P05|P04,P16|P02|P01,False,False,3
+T104,validation,P02,P06,Sauce,P01|P06,P06|P16|P12,True,True,2
+T105,validation,P09,P10,Pen,P10,P06|P16|P02,True,False,1
+T106,validation,P15,P16,Keyboard,P16|P06,P06|P16|P02,True,True,2
+T107,validation,P05|P06,P12,Desk mat,P03|P02,P16|P02|P12,False,True,2
+T109,validation,P05|P06|P14,P16,Keyboard,P03|P12|P02,P16|P02|P12,False,True,3
+T110,validation,P02,P07,Rice,P01|P06,P06|P16|P12,False,False,2
+T113,validation,P05|P06|P08,P14,Pro editor,P03|P02|P12,P16|P02|P12,False,False,3
+T114,validation,P01|P02|P05|P06|P08|P15,P16,Keyboard,P03|P16|P12,P16|P12|P10,True,True,3
+T115,validation,P03|P05|P06,P07,Rice,P01|P02,P16|P02|P12,False,False,2
+T118,validation,P07,P11,Desk lamp,P12|P16,P06|P16|P02,False,False,2
+T119,validation,P03|P05,P11,Desk lamp,P06|P01|P02,P06|P16|P02,False,False,3
+T120,validation,P06|P07,P12,Desk mat,P05|P12|P16,P16|P02|P12,True,True,3
+T121,validation,P01|P02,P03,Tea,P03|P06,P06|P16|P12,True,False,2
+T122,validation,P01|P02|P04|P05,P06,Sauce,P10|P03|P06,P06|P16|P12,True,True,3
+T123,validation,P03|P14|P15,P16,Keyboard,P12|P16|P01,P06|P16|P02,True,True,5
+T124,validation,P09|P10,P13,Basic editor,P04,P06|P16|P02,False,False,1
+T126,validation,P04,P12,Desk mat,P10,P06|P16|P02,False,False,1
+T127,validation,P02|P05|P06|P12,P15,Mouse,P03|P01,P16|P10|P01,False,False,2
+T128,validation,P05|P06|P07,P16,Keyboard,P03|P02|P12,P16|P02|P12,False,True,4
+T132,test,P03|P04,P11,Desk lamp,P10|P01|P02,P06|P16|P02,False,False,3
+T133,test,P02,P12,Desk mat,P01|P06,P06|P16|P12,False,True,2
+T134,test,P01|P06|P14,P16,Keyboard,P05|P02|P03,P16|P02|P12,False,True,4
+T135,test,P01|P02|P04|P06,P12,Desk mat,P05|P10|P03,P16|P12|P10,False,True,3
+T136,test,P02|P03|P12,P13,Basic editor,P01|P06,P06|P16|P10,False,False,2
+T137,test,P02|P06|P08|P09,P10,Pen,P10|P05|P01,P16|P12|P10,True,True,4
+T138,test,P12,P16,Keyboard,P06,P06|P16|P02,False,True,1
+T139,test,P07|P10|P12,P16,Keyboard,P09|P04|P16,P06|P16|P02,True,True,4
+T140,test,P03|P04,P12,Desk mat,P10|P01|P02,P06|P16|P02,False,False,3
+T141,test,P01|P02,P13,Basic editor,P03|P06,P06|P16|P12,False,False,2
+T142,test,P06|P09|P10|P15,P16,Keyboard,P05|P04|P16,P16|P02|P12,True,True,3
+T143,test,P03|P10,P12,Desk mat,P09|P04|P01,P06|P16|P02,False,False,4
+T144,test,P06|P07,P10,Pen,P05|P12|P16,P16|P02|P12,False,False,3
+T145,test,P01|P02|P07|P09,P10,Pen,P10|P03|P12,P06|P16|P12,True,False,5
+T146,test,P01|P02|P07|P08|P15,P16,Keyboard,P03|P16|P12,P06|P16|P12,True,True,4
+T147,test,P05|P06|P09,P10,Pen,P10|P03|P02,P16|P02|P12,True,False,3
+T148,test,P03,P08,Beans,P01|P02,P06|P16|P02,False,False,2
+T150,test,P06|P10|P11,P16,Keyboard,P09|P05|P13,P16|P02|P12,False,True,4
+T151,test,P01|P02|P09|P10|P15,P16,Keyboard,P04|P03|P16,P06|P16|P12,True,True,4
+T152,test,P05,P06,Sauce,P03|P06|P02,P06|P16|P02,True,True,3
+T153,test,P07|P10,P16,Keyboard,P09|P04|P12,P06|P16|P02,False,True,4
+T154,test,P10|P11,P13,Basic editor,P09|P13|P04,P06|P16|P02,True,False,3
+T157,test,P10,P13,Basic editor,P09|P04,P06|P16|P02,False,False,2
+T158,test,P15,P16,Keyboard,P16|P06,P06|P16|P02,True,True,2
+T159,test,P04|P09|P10|P13,P14,Pro editor,P06,P06|P16|P02,False,False,1
